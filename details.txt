@@ -1,0 +1,229 @@
+# Aadarsh Kirtiveer Sonkamble
+
+Backend & AI Systems Engineer | FastAPI • PostgreSQL • AI Agents
+Email: [aadarshsonkamble@outlook.com](mailto:aadarshsonkamble@outlook.com)
+Location: Pune, India
+GitHub: [https://github.com/0blank07](https://github.com/0blank07)
+Portfolio: [https://aadarshsonkamble.dev](https://aadarshsonkamble.dev)
+X (Twitter): [https://x.com/_0Blank](https://x.com/_0Blank)
+
+---
+
+## HERO
+
+Hi, I’m Aadarsh Sonkamble
+Backend & AI Systems Engineer building scalable APIs and intelligent agent-driven systems
+
+Built a production platform with 100+ daily users and 1,000+ API requests/day
+
+---
+
+## ABOUT
+
+I’m a backend engineer with strong experience in building scalable systems using FastAPI and PostgreSQL, combined with hands-on work in AI agents and automation.
+
+I focus on designing high-performance APIs, optimizing database queries, and building production-ready architectures. Alongside this, I develop AI-driven systems using LangChain and LangGraph to create intelligent workflows and automation pipelines.
+
+I enjoy working at the intersection of backend engineering and AI, building systems that are both performant and intelligent. I have experience building end-to-end systems—from backend APIs and databases to automation pipelines and production deployments.
+
+---
+
+## PROJECTS
+
+### ZenithFCM — Scalable Data Platform & Backend System
+
+* Built a production platform serving 100+ daily active users
+* Handling 1,000+ API requests/day with optimized backend performance
+* Designed backend using FastAPI with efficient routing and response handling
+* Structured PostgreSQL database for high-frequency read queries
+* Integrated real-time data using Supabase
+* Developed frontend using Next.js 14 + React 18
+* Implemented analytics and visualization using Chart.js
+* Achieved Google PageSpeed scores: 99 Performance, 100 Accessibility, 100 SEO
+* Designed system architecture to efficiently handle high-frequency read operations and scalability
+
+Impact:
+Scaled from 0 to 100+ daily users with consistent performance and fast response times
+
+Tech Stack:
+Frontend:
+React, Next.js (App Router)
+
+Backend:
+Python, FastAPI
+
+Database:
+PostgreSQL, Supabase (used for player pricing data)
+
+Infrastructure:
+VPS Hosting, Nginx
+
+Other:
+Chart.js, html2canvas
+
+Live: [https://zenithfcm.com](https://zenithfcm.com)
+
+---
+
+### SignalGuard — Autonomous AI Monitoring & Self-Healing System
+
+* Built an AI-powered monitoring and remediation platform
+* Ingests infrastructure metrics and logs to detect anomalies
+* Uses LangChain and LangGraph agents for root cause analysis
+* Automatically generates and opens Git pull requests with fixes
+* Implements human-in-the-loop validation workflow
+* Integrates backend systems with intelligent automation pipelines
+
+Tech Stack:
+Python, FastAPI, PostgreSQL, SQLAlchemy, LangChain, LangGraph, GitHub API, REST APIs
+
+github: https://github.com/0blank07/SignalGuard
+
+---
+
+### AgentFlow — Multi-Agent Automation System
+
+* Developed multi-agent system using LangChain and LangGraph
+* Implemented task routing, memory management, and tool execution
+* Designed modular architecture for scalable agent workflows
+* Built structured pipelines for intelligent task execution
+* Designed orchestration layer to coordinate multiple agents with shared memory and execution flow
+
+Tech Stack:
+Python, LangChain, LangGraph, LLM APIs, FastAPI (for orchestration), JSON-based workflows
+
+github: https://github.com/0blank07/agentflow
+
+---
+
+### StoryGen AI — AI Content Generation System
+
+* Built prompt-to-content pipeline using LLMs
+* Designed structured outputs for storytelling workflows
+* Focused on creative AI applications and automation
+* Demonstrates integration of backend systems with AI generation
+
+Tech Stack:
+Python, LangChain, LLM APIs, FastAPI (optional API layer), Prompt Engineering, JSON output structuring
+github: https://github.com/0blank07/StoryGen
+
+---
+
+### TrackerBot — Real-Time Market Data & Analytics System
+
+* Built system to fetch and process real-time FC Mobile market data
+* Generated charts, graphs, and statistical insights
+* Designed automated pipelines for continuous data updates
+* Focused on high-frequency data handling and visualization
+
+Impact:
+Enabled real-time tracking and visualization of market trends for improved decision-making
+
+Tech Stack:
+Python, APIs, Data Processing
+
+GitHub: [https://github.com/0blank07/Tracker-bot](https://github.com/0blank07/Tracker-bot)
+
+---
+
+### KindQuest — Gamified Discord Automation Platform
+
+* Built Discord bot for generating kindness challenges and tracking participation
+* Designed leaderboard system with real-time updates
+* Implemented event-driven automation and engagement workflows
+* Focused on community interaction and behavioral design systems
+
+Tech Stack:
+Python, Discord API
+
+GitHub: [https://github.com/0blank07/KindQuest](https://github.com/0blank07/KindQuest)
+
+---
+
+### Custom CMS (Zenith Admin System)
+
+* Built custom CMS using Next.js server architecture (no Express)
+* Designed PostgreSQL schema and query layer using node-postgres
+* Enabled blog publishing and admin workflows
+* Integrated CMS directly with production platform
+
+Tech Stack:
+Next.js, PostgreSQL, Node.js
+Live: https://zenithfcm.com/admin
+
+---
+
+## AI SYSTEMS IN PRODUCTION
+
+### Autonomous AI Agent (Twitter/X)
+
+* Built an AI agent that autonomously generates and publishes content
+* Focused on science, innovation, and technology updates
+* Designed fully automated pipeline (input → processing → posting)
+* Uses LLMs for content generation and summarization
+* Scheduled and event-based execution
+* Demonstrates real-world deployment of AI agents
+
+Tech Stack:
+Python, LLM APIs, LangChain (optional orchestration), Twitter/X API, Cron Jobs / Scheduler, REST APIs
+
+---
+
+## EXPERIENCE
+
+### Freelance Backend & AI Engineer
+
+* Built scalable APIs using FastAPI
+* Designed and optimized PostgreSQL databases
+* Improved query performance and system efficiency
+* Developed AI agents using LangChain and LangGraph
+* Created web scraping pipelines for structured data extraction
+* Built automation systems for real-world use cases
+
+---
+
+## SKILLS
+
+### Backend Engineering
+
+Python, FastAPI, PostgreSQL, API Design, System Design, Database Optimization
+
+### AI & Automation
+
+LangChain, LangGraph, AI Agents, LLM Integration, Workflow Automation, Prompt Engineering
+
+### Tools & Technologies
+
+Next.js, Node.js, Supabase, Nginx, Chart.js, html2canvas, Web Scraping
+
+---
+
+## HACKATHONS
+
+* AgentathonX 2026 – India’s First AI Agentathon
+* GitLab AI Hackathon
+* INNOSpark Pitch Competition
+* Midnight Hackers
+
+---
+
+## EDUCATION
+
+B.Sc. Computer Science (Graduate)
+Savitribai Phule Pune University (SPPU)
+Tikaram Jagannath College
+
+Post Graduate Program in AI andn Machine Learning
+(Purdue University, Indiana, USA – Partnered Program with IBM)
+
+---
+
+## CONTACT
+
+Email: [aadarshsonkamble@outlook.com](mailto:aadarshsonkamble@outlook.com)
+GitHub: [https://github.com/0blank07](https://github.com/0blank07)
+linkedin: [https://www.linkedin.com/in/aadarshsonkamble/](https://www.linkedin.com/in/aadarshsonkamble/)
+Portfolio: [https://aadarshsonkamble.dev](https://aadarshsonkamble.dev)
+Twitter/X: [https://x.com/_0Blank](https://x.com/_0Blank)
+
+You can see all projects on Github

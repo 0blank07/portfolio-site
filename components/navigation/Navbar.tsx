@@ -1,0 +1,141 @@
+"use client";
+
+import Link from "next/link";
+import { useCallback, useEffect, useState } from "react";
+import { Container } from "@/components/layout/Container";
+import { MobileMenu } from "@/components/navigation/MobileMenu";
+
+const NAV_LINKS = [
+  { href: "#about", label: "About" },
+  { href: "#projects", label: "Projects" },
+  { href: "#skills", label: "Skills" },
+  { href: "#experience", label: "Experience" },
+  { href: "#contact", label: "Contact" },
+];
+
+export function Navbar() {
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState("about");
+
+  useEffect(() => {
+    const onScroll = () => {
+      setIsScrolled(window.scrollY > 12);
+    };
+
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, []);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visibleEntry = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+        if (visibleEntry?.target.id) {
+          setActiveSection(visibleEntry.target.id);
+        }
+      },
+      {
+        rootMargin: "-25% 0px -55% 0px",
+        threshold: [0.15, 0.35, 0.55],
+      },
+    );
+
+    NAV_LINKS.forEach((link) => {
+      const sectionId = link.href.replace("#", "");
+      const section = document.getElementById(sectionId);
+      if (section) observer.observe(section);
+    });
+
+    return () => {
+      observer.disconnect();
+    };
+  }, []);
+
+  const closeMenu = useCallback(() => {
+    setIsOpen(false);
+  }, []);
+
+  return (
+    <header
+      className={`sticky top-0 z-50 transition-all duration-300 ${
+        isScrolled
+          ? "border-b border-card-border/70 bg-background/70 backdrop-blur-xl"
+          : "bg-transparent"
+      }`}
+    >
+      <Container className="relative">
+        <div className="flex h-16 items-center justify-between lg:h-18">
+          <Link
+            href="#hero"
+            className="text-sm font-semibold tracking-[0.16em] text-foreground uppercase"
+          >
+            Aadarsh
+          </Link>
+
+          <nav aria-label="Primary navigation" className="hidden lg:block">
+            <ul className="flex items-center gap-7">
+              {NAV_LINKS.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    aria-current={activeSection === link.href.slice(1) ? "page" : undefined}
+                    className={`group relative text-sm transition-colors ${
+                      activeSection === link.href.slice(1)
+                        ? "text-foreground"
+                        : "text-muted-foreground hover:text-foreground"
+                    }`}
+                  >
+                    {link.label}
+                    <span
+                      className={`absolute -bottom-1 left-0 h-px bg-accent transition-all duration-300 ${
+                        activeSection === link.href.slice(1) ? "w-full" : "w-0 group-hover:w-full"
+                      }`}
+                    />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <button
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded={isOpen}
+            aria-controls="mobile-nav"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-card-border text-foreground transition-colors hover:bg-white/5 lg:hidden"
+            onClick={() => setIsOpen((open) => !open)}
+          >
+            <span className="sr-only">Menu</span>
+            <span className="relative block h-3.5 w-4">
+              <span
+                className={`absolute left-0 top-0 h-0.5 w-4 bg-current transition-transform duration-200 ${
+                  isOpen ? "translate-y-[6px] rotate-45" : ""
+                }`}
+              />
+              <span
+                className={`absolute left-0 top-[6px] h-0.5 w-4 bg-current transition-opacity duration-200 ${
+                  isOpen ? "opacity-0" : "opacity-100"
+                }`}
+              />
+              <span
+                className={`absolute left-0 top-3 h-0.5 w-4 bg-current transition-transform duration-200 ${
+                  isOpen ? "-translate-y-[6px] -rotate-45" : ""
+                }`}
+              />
+            </span>
+          </button>
+        </div>
+      </Container>
+      <div id="mobile-nav">
+        <MobileMenu links={NAV_LINKS} isOpen={isOpen} onClose={closeMenu} />
+      </div>
+    </header>
+  );
+}
