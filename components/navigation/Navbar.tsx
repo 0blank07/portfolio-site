@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { Container } from "@/components/layout/Container";
 import { MobileMenu } from "@/components/navigation/MobileMenu";
+import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
 const NAV_LINKS = [
   { href: "#about", label: "About" },
@@ -34,6 +35,14 @@ export function Navbar() {
     const sectionIds = NAV_LINKS.map((link) => link.href.slice(1));
 
     const updateActiveSection = () => {
+      const scrollBottom = window.scrollY + window.innerHeight;
+      const documentBottom = document.documentElement.scrollHeight - 2;
+
+      if (scrollBottom >= documentBottom) {
+        setActiveSection("contact");
+        return;
+      }
+
       const currentScroll = window.scrollY + 140;
       let currentSection = sectionIds[0];
 
@@ -77,7 +86,7 @@ export function Navbar() {
             href="#hero"
             className="text-sm font-semibold tracking-[0.16em] text-foreground uppercase"
           >
-            Aadarsh
+            BLANK
           </Link>
 
           <nav aria-label="Primary navigation" className="hidden lg:block">
@@ -105,33 +114,36 @@ export function Navbar() {
             </ul>
           </nav>
 
-          <button
-            type="button"
-            aria-label="Toggle navigation menu"
-            aria-expanded={isOpen}
-            aria-controls="mobile-nav"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-card-border text-foreground transition-colors hover:bg-white/5 lg:hidden"
-            onClick={() => setIsOpen((open) => !open)}
-          >
-            <span className="sr-only">Menu</span>
-            <span className="relative block h-3.5 w-4">
-              <span
-                className={`absolute left-0 top-0 h-0.5 w-4 bg-current transition-transform duration-200 ${
-                  isOpen ? "translate-y-[6px] rotate-45" : ""
-                }`}
-              />
-              <span
-                className={`absolute left-0 top-[6px] h-0.5 w-4 bg-current transition-opacity duration-200 ${
-                  isOpen ? "opacity-0" : "opacity-100"
-                }`}
-              />
-              <span
-                className={`absolute left-0 top-3 h-0.5 w-4 bg-current transition-transform duration-200 ${
-                  isOpen ? "-translate-y-[6px] -rotate-45" : ""
-                }`}
-              />
-            </span>
-          </button>
+          <div className="flex items-center gap-2">
+            <ThemeToggle />
+            <button
+              type="button"
+              aria-label="Toggle navigation menu"
+              aria-expanded={isOpen}
+              aria-controls="mobile-nav"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-card-border text-foreground transition-colors hover:bg-white/5 lg:hidden"
+              onClick={() => setIsOpen((open) => !open)}
+            >
+              <span className="sr-only">Menu</span>
+              <span className="relative block h-3.5 w-4">
+                <span
+                  className={`absolute left-0 top-0 h-0.5 w-4 bg-current transition-transform duration-200 ${
+                    isOpen ? "translate-y-[6px] rotate-45" : ""
+                  }`}
+                />
+                <span
+                  className={`absolute left-0 top-[6px] h-0.5 w-4 bg-current transition-opacity duration-200 ${
+                    isOpen ? "opacity-0" : "opacity-100"
+                  }`}
+                />
+                <span
+                  className={`absolute left-0 top-3 h-0.5 w-4 bg-current transition-transform duration-200 ${
+                    isOpen ? "-translate-y-[6px] -rotate-45" : ""
+                  }`}
+                />
+              </span>
+            </button>
+          </div>
         </div>
       </Container>
       <div id="mobile-nav">
