@@ -18,7 +18,7 @@ export function ContactSection() {
                 href={link.href}
                 target={link.href.startsWith("mailto:") ? undefined : "_blank"}
                 rel={link.href.startsWith("mailto:") ? undefined : "noreferrer"}
-                className="group flex h-full items-center justify-between rounded-xl border border-card-border/80 bg-white/[0.02] p-4 transition-all duration-300 hover:scale-[1.01] hover:border-accent/40 hover:bg-white/[0.04]"
+                className="group flex h-full min-h-13 items-center justify-between rounded-xl border border-card-border/80 bg-white/[0.02] p-4 transition-all duration-300 hover:border-accent/40 hover:bg-white/[0.04]"
               >
                 <span className="text-sm font-medium text-foreground sm:text-base">
                   {link.label}

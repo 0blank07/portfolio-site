@@ -38,7 +38,7 @@ export function ThemeToggle() {
       type="button"
       onClick={handleToggle}
       aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
-      className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-card-border text-foreground transition-all duration-200 hover:bg-white/5"
+      className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-card-border text-foreground transition-all duration-200 hover:bg-white/5"
     >
       <span aria-hidden="true" className="text-sm font-semibold">
         {theme === "dark" ? "☀" : "◐"}

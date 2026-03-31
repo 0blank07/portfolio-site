@@ -24,21 +24,21 @@ export function ProjectCard({ project }: ProjectCardProps) {
         {project.highlights.map((highlight) => (
           <li key={highlight} className="flex gap-2">
             <span aria-hidden="true" className="mt-[0.45rem] h-1.5 w-1.5 rounded-full bg-accent" />
-            <span>{highlight}</span>
+            <span className="break-words">{highlight}</span>
           </li>
         ))}
       </ul>
 
       <ProjectTagList tags={project.techStack} />
 
-      <div className="mt-6 flex flex-wrap gap-3">
+      <div className="mt-6 flex flex-wrap gap-2.5">
         {project.links.map((link) => (
           <Link
             key={`${project.title}-${link.label}`}
             href={link.href}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex h-10 items-center justify-center rounded-full border border-card-border px-4 text-sm text-foreground transition-all duration-300 hover:border-accent/55 hover:bg-white/[0.04]"
+            className="inline-flex h-10 min-w-[7.25rem] items-center justify-center rounded-full border border-card-border px-4 text-sm text-foreground transition-all duration-300 hover:border-accent/55 hover:bg-white/[0.04] sm:min-w-0"
           >
             {link.label}
           </Link>

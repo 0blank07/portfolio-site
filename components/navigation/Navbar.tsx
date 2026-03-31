@@ -76,12 +76,12 @@ export function Navbar() {
     <header
       className={`sticky top-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "border-b border-card-border/70 bg-background/70 backdrop-blur-xl"
+          ? "border-b border-card-border/70 bg-background/82 backdrop-blur-xl"
           : "bg-transparent"
       }`}
     >
       <Container className="relative">
-        <div className="flex h-16 items-center justify-between lg:h-18">
+        <div className="flex h-15 items-center justify-between sm:h-16 lg:h-18">
           <Link
             href="#hero"
             className="text-sm font-semibold tracking-[0.16em] text-foreground uppercase"
@@ -121,7 +121,7 @@ export function Navbar() {
               aria-label="Toggle navigation menu"
               aria-expanded={isOpen}
               aria-controls="mobile-nav"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-card-border text-foreground transition-colors hover:bg-white/5 lg:hidden"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-card-border text-foreground transition-colors hover:bg-white/5 lg:hidden"
               onClick={() => setIsOpen((open) => !open)}
             >
               <span className="sr-only">Menu</span>

@@ -31,14 +31,14 @@ export function MobileMenu({ links, isOpen, onClose }: MobileMenuProps) {
         isOpen ? "visible opacity-100" : "invisible opacity-0"
       }`}
     >
-      <nav aria-label="Mobile navigation" className="mx-auto max-w-6xl px-4 py-4 sm:px-6">
-        <ul className="space-y-2">
+      <nav aria-label="Mobile navigation" className="mx-auto max-w-6xl px-5 py-4 sm:px-6">
+        <ul className="space-y-2.5">
           {links.map((link) => (
             <li key={link.href}>
               <Link
                 href={link.href}
                 onClick={onClose}
-                className="block rounded-lg px-3 py-3 text-sm font-medium text-foreground/95 transition-colors hover:bg-white/5"
+                className="block rounded-lg px-3 py-3.5 text-base font-medium text-foreground/95 transition-colors hover:bg-white/5"
               >
                 {link.label}
               </Link>

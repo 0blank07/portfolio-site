@@ -7,13 +7,13 @@ export function HeroSection() {
   return (
     <Section id="hero" className="pt-24 sm:pt-28 lg:pt-32">
       <Reveal className="max-w-3xl space-y-5">
-        <p className="text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
+        <p className="text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground sm:text-sm">
           Backend & AI Systems Engineer
         </p>
-        <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">
+        <h1 className="text-3xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">
           {portfolioData.hero.title}
         </h1>
-        <p className="text-base leading-relaxed text-muted-foreground sm:text-lg">
+        <p className="text-[15px] leading-relaxed text-muted-foreground sm:text-lg">
           {portfolioData.hero.subtitle}
         </p>
         <p className="text-sm text-foreground/90 sm:text-base">{portfolioData.hero.metric}</p>
