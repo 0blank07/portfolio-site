@@ -20,6 +20,7 @@ export interface SkillGroup {
 export interface ContactLink {
   label: string;
   href: string;
+  icon: "email" | "github" | "linkedin" | "twitter" | "portfolio";
 }
 
 export interface PortfolioData {

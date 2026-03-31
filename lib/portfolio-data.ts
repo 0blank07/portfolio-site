@@ -184,12 +184,22 @@ export const portfolioData: PortfolioData = {
     "Post Graduate Program in AI and Machine Learning (Purdue University partnered program with IBM)",
   ],
   contact: [
-    { label: "Email", href: "mailto:aadarshsonkamble@outlook.com" },
-    { label: "GitHub", href: "https://github.com/0blank07" },
+    {
+      label: "Email",
+      href: "mailto:aadarshsonkamble@outlook.com",
+      icon: "email",
+    },
+    { label: "GitHub", href: "https://github.com/0blank07", icon: "github" },
     {
       label: "LinkedIn",
       href: "https://www.linkedin.com/in/aadarshsonkamble/",
+      icon: "linkedin",
     },
-    { label: "Twitter/X", href: "https://x.com/_0Blank" },
+    { label: "Twitter/X", href: "https://x.com/_0Blank", icon: "twitter" },
+    {
+      label: "Portfolio",
+      href: "https://aadarshsonkamble.dev",
+      icon: "portfolio",
+    },
   ],
 };

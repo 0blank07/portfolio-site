@@ -8,8 +8,8 @@ import { MobileMenu } from "@/components/navigation/MobileMenu";
 const NAV_LINKS = [
   { href: "#about", label: "About" },
   { href: "#projects", label: "Projects" },
-  { href: "#skills", label: "Skills" },
   { href: "#experience", label: "Experience" },
+  { href: "#skills", label: "Skills" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -31,30 +31,31 @@ export function Navbar() {
   }, []);
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visibleEntry = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+    const sectionIds = NAV_LINKS.map((link) => link.href.slice(1));
 
-        if (visibleEntry?.target.id) {
-          setActiveSection(visibleEntry.target.id);
+    const updateActiveSection = () => {
+      const currentScroll = window.scrollY + 140;
+      let currentSection = sectionIds[0];
+
+      sectionIds.forEach((sectionId) => {
+        const section = document.getElementById(sectionId);
+        if (!section) return;
+
+        if (currentScroll >= section.offsetTop) {
+          currentSection = sectionId;
         }
-      },
-      {
-        rootMargin: "-25% 0px -55% 0px",
-        threshold: [0.15, 0.35, 0.55],
-      },
-    );
+      });
 
-    NAV_LINKS.forEach((link) => {
-      const sectionId = link.href.replace("#", "");
-      const section = document.getElementById(sectionId);
-      if (section) observer.observe(section);
-    });
+      setActiveSection(currentSection);
+    };
+
+    updateActiveSection();
+    window.addEventListener("scroll", updateActiveSection, { passive: true });
+    window.addEventListener("resize", updateActiveSection);
 
     return () => {
-      observer.disconnect();
+      window.removeEventListener("scroll", updateActiveSection);
+      window.removeEventListener("resize", updateActiveSection);
     };
   }, []);
 
